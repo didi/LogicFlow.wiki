@@ -41,11 +41,11 @@ LogicFlow 当前已具备了哪些能力呢，我会分两部分来介绍。
 
 基于上述拓展的能力，前端研发能够根据实际业务场景的需求，灵活的开发出所需的节点、组件等。下面有两个基于 LogicFlow 拓展能力做出的流程图：
 
-BPMN： http://logic-flow.org/examples/#/extension/bpmn
+BPMN： http://logic-flow.org/examples/#/usage/bpmn
 
 ![图片:bpmn](https://dpubstatic.udache.com/static/dpubimg/CS6S6q9Yxf/lfexample2.gif)
 
-审批流程：http://logic-flow.org/examples/#/extension/approve
+审批流程：http://logic-flow.org/examples/#/usage/approve
 
 ![图片: 审批流](https://dpubstatic.udache.com/static/dpubimg/uBeSlMEytL/lfexample3.gif)
 
